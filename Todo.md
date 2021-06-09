@@ -19,4 +19,3 @@ Listed in no particular order...
 - [ ] Periodic downloads
 - [ ] Option to autoremove completed items
 - [ ] Change initial start dialog into a standalone window (opened before the main one)
-- [ ] Remove MSYS2 FFmpeg workaround
