@@ -2,7 +2,6 @@ Listed in no particular order...
 
 - [ ] Delete multiple (unfinished) items at once
 - [ ] Select all items
-- [ ] Use database instead of plain text file (or at least provide it as additional option)
 - [ ] Check name template and duration for valid values
 - [ ] Come up with a better widget for setting the duration value (vertical spin buttons are too clunky)
 - [ ] CLI interface
@@ -18,4 +17,4 @@ Listed in no particular order...
 - [ ] Use a portal to call the default text editor for Flatpak builds
 - [ ] Option to autoremove completed items
 - [ ] Change initial start dialog into a standalone window (opened before the main one)
-- [ ] Parse items individually as well (use runtime database to avoid duplicates across items)
+- [ ] Check if container template needs to be an attribute
