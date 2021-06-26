@@ -18,3 +18,4 @@ Listed in no particular order...
 - [ ] Option to autoremove completed items
 - [ ] Change initial start dialog into a standalone window (opened before the main one)
 - [ ] Check if container template needs to be an attribute
+- [ ] Automatically cancel all containers on error
