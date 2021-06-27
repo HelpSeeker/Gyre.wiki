@@ -17,4 +17,3 @@ Listed in no particular order...
 - [ ] Use a portal to call the default text editor for Flatpak builds
 - [ ] Option to autoremove completed items
 - [ ] Change initial start dialog into a standalone window (opened before the main one)
-- [ ] Check if container template needs to be an attribute
