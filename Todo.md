@@ -15,5 +15,4 @@ Listed in no particular order...
 - [ ] Support for tags/searches/etc. in list files (maybe change it to a separate add category)
 - [ ] Make the purpose of the clean button more clear
 - [ ] Use a portal to call the default text editor for Flatpak builds
-- [ ] Option to autoremove completed items
 - [ ] Change initial start dialog into a standalone window (opened before the main one)
